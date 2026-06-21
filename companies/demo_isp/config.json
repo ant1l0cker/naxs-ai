@@ -1,0 +1,19 @@
+{
+  "name": "Demo ISP",
+  "industry": "Internet Provider",
+  "services": [
+    "WiFi",
+    "Fibre",
+    "Installation"
+  ],
+  "packages": [
+    {
+      "name": "100 Mbps",
+      "price": "3000 KES"
+    }
+  ],
+  "rules": [
+    "Be professional",
+    "Ask location"
+  ]
+}

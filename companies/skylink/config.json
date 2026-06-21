@@ -1,0 +1,49 @@
+{
+  "name": "SkyLink Internet",
+
+  "industry": "Internet Service Provider",
+
+  "description": "Home and business fibre internet provider",
+
+  "services": [
+    "Fibre internet",
+    "Home WiFi",
+    "Business internet",
+    "Router installation",
+    "Technical support"
+  ],
+
+
+  "packages": [
+
+    {
+      "name":"50 Mbps",
+      "price":"2500 KES/month"
+    },
+
+    {
+      "name":"150 Mbps",
+      "price":"5000 KES/month"
+    },
+
+    {
+      "name":"300 Mbps",
+      "price":"10000 KES/month"
+    }
+
+  ],
+
+
+  "rules":[
+
+    "Ask location before installation",
+    "Never invent prices",
+    "Be professional",
+    "Recommend based on customer needs"
+
+  ],
+
+
+  "support":"0712345678"
+
+}
